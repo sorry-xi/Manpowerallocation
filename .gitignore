@@ -1,0 +1,22 @@
+# PostgreSQL 运行环境及数据库数据
+.pg/
+
+# NiceGUI 用户数据
+.nicegui/storage-*.json
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 环境配置
+.env
+.env.*
+!.env.example
+
+# 日志
+*.log
+
+# IDE
+.idea/
